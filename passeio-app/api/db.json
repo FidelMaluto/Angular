@@ -1,9 +1,20 @@
 {
-    "categorias": [
-        {
-            "id": "1",
-            "nome": "Restaurantes",
-            "descricao": "Lugares para alimentação"
-        }
-    ]
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Restaurantes",
+      "descricao": "Lugares para alimentação"
+    },
+    {
+      "id": "ii0S8R7XYHU",
+      "nome": "Prais",
+      "descricao": "Lugares para diverção"
+    },
+    {
+      "id": "4aqarBxOQi8",
+      "nome": "Shoppings",
+      "descricao": "Lugares para diverção, compras e muito mais"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

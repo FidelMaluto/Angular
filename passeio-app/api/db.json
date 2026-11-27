@@ -14,6 +14,11 @@
       "id": "4aqarBxOQi8",
       "nome": "Shoppings",
       "descricao": "Lugares para diverção, compras e muito mais"
+    },
+    {
+      "nome": "Deby",
+      "descricao": "hjjjfkkgh\n",
+      "id": "gb3yNHTJYks"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

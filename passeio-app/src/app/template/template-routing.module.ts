@@ -14,6 +14,12 @@ const routes: Routes = [
             (m) => m.CategoriasModule,
           ),
       },
+      {
+        path: 'lugares',
+        loadChildren: () =>
+          import('../lugares/lugares.module').then((m) => m.LugaresModule),
+        pathMatch: 'full',
+      },
     ],
   },
 ];

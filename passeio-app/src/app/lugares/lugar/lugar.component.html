@@ -24,11 +24,13 @@
       <select
         id="categoria"
         name="categoria"
-        formControlName="nome"
+        formControlName="categoria"
         class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400"
       >
-      <option [value]="">Selecione Categoria</option>
-      <option *ngFor="let cat of categorias" [value]="cat.nome">{{ cat.nome }}</option>
+        <option [value]="">Selecione Categoria</option>
+        <option *ngFor="let cat of categorias" [value]="cat.nome">
+          {{ cat.nome }}
+        </option>
       </select>
     </div>
 
@@ -62,20 +64,21 @@
 
     <div class="mb-4">
       <label for="avaliacao" class="block text-gray-600 font-medium mb-2"
-        >Avaliação</label>
-        <select
-        id="categoria"
-        name="categoria"
-        formControlName="nome"
+        >Avaliação</label
+      >
+      <select
+        id="avaliacao"
+        name="avaliacao"
+        formControlName="avaliacao"
         class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400"
       >
-      <option [value]="">Selecione avalição</option>
-      <option [value]="1">1 - Ruim</option>
-      <option [value]="2">2 - Regular</option>
-      <option [value]="3">3 - Bom</option>
-      <option [value]="4">4 - Muito Bom</option>
-      <option [value]="5">5 - Excelente</option>
-    </select>
+        <option [value]="">Selecione avalição</option>
+        <option [value]="1">1 - Ruim</option>
+        <option [value]="2">2 - Regular</option>
+        <option [value]="3">3 - Bom</option>
+        <option [value]="4">4 - Muito Bom</option>
+        <option [value]="5">5 - Excelente</option>
+      </select>
     </div>
 
     <button

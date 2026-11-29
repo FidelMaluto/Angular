@@ -21,4 +21,9 @@ export class LugarComponent {
       avaliacao: new FormControl('', Validators.required),
     })
   }
+
+  salvar(){
+    console.log('Valores: ', this.camposForm.value);
+  }
+  
 }

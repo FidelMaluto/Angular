@@ -29,6 +29,14 @@
       "urlFoto": "https://imagens.com/ilha.png",
       "avaliacao": "4",
       "id": "txmejZbQZho"
+    },
+    {
+      "nome": "Outlet",
+      "categoria": "Shoppings",
+      "localizacao": "Icolo e Bengo",
+      "urlFoto": "https://imagens.com/outlet.png",
+      "avaliacao": "5",
+      "id": "Ni2UVvZ1hXQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

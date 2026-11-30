@@ -9,12 +9,15 @@
       >
       <input
         type="text"
-        id="lugar"
-        name="lugar"
+        id="nome"
+        name="nome"
         formControlName="nome"
         placeholder="Ex: Pôr do Sol, Hotel Palmeiras"
         class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400"
       />
+      <span class="text-red-500 text-sm" *ngIf="isCampoInvalido('nome')">
+        Campo Obrigatório
+      </span>
     </div>
 
     <div class="mb-4">
@@ -31,6 +34,9 @@
         <option *ngFor="let cat of categorias" [value]="cat.nome">
           {{ cat.nome }}
         </option>
+        <span class="text-red-500 text-sm" *ngIf="isCampoInvalido('categoria')">
+          Campo Obrigatório
+        </span>
       </select>
     </div>
 
@@ -46,6 +52,9 @@
         placeholder="Ex: Icolo e Bengo"
         class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400"
       />
+      <span class="text-red-500 text-sm" *ngIf="isCampoInvalido('localizacao')">
+        Campo Obrigatório
+      </span>
     </div>
 
     <div class="mb-4">
@@ -60,6 +69,9 @@
         placeholder="Ex: https://exemplo.com/foto.png"
         class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400"
       />
+      <span class="text-red-500 text-sm" *ngIf="isCampoInvalido('urlFoto')">
+        Campo Obrigatório
+      </span>
     </div>
 
     <div class="mb-4">
@@ -79,6 +91,9 @@
         <option [value]="4">4 - Muito Bom</option>
         <option [value]="5">5 - Excelente</option>
       </select>
+      <span class="text-red-500 text-sm" *ngIf="isCampoInvalido('avaliacao')">
+        Campo Obrigatório
+      </span>
     </div>
 
     <button

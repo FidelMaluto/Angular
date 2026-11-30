@@ -34,10 +34,10 @@
         <option *ngFor="let cat of categorias" [value]="cat.nome">
           {{ cat.nome }}
         </option>
-        <span class="text-red-500 text-sm" *ngIf="isCampoInvalido('categoria')">
-          Campo Obrigatório
-        </span>
       </select>
+      <span class="text-red-500 text-sm" *ngIf="isCampoInvalido('categoria')">
+        Campo Obrigatório
+      </span>
     </div>
 
     <div class="mb-4">

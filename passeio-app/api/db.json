@@ -37,6 +37,14 @@
       "urlFoto": "https://imagens.com/outlet.png",
       "avaliacao": "5",
       "id": "Ni2UVvZ1hXQ"
+    },
+    {
+      "nome": "HCTA",
+      "categoria": "Restaurantes",
+      "localizacao": "Luanda",
+      "urlFoto": "https://imagens.com/hcta.png",
+      "avaliacao": "5",
+      "id": "PAWkef02GWQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

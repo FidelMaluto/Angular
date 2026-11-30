@@ -21,6 +21,15 @@
       "id": "gb3yNHTJYks"
     }
   ],
-  "lugares": [],
+  "lugares": [
+    {
+      "nome": "Ilha",
+      "categoria": "Prais",
+      "localizacao": "Luanda",
+      "urlFoto": "https://imagens.com/ilha.png",
+      "avaliacao": "4",
+      "id": "txmejZbQZho"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

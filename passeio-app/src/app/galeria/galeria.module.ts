@@ -5,15 +5,8 @@ import { GaleriaRoutingModule } from './galeria-routing.module';
 import { GaleriaComponent } from './galeria/galeria.component';
 import { FormsModule } from '@angular/forms';
 
-
 @NgModule({
-  declarations: [
-    GaleriaComponent
-  ],
-  imports: [
-    CommonModule,
-    GaleriaRoutingModule,
-    FormsModule
-  ]
+  declarations: [GaleriaComponent],
+  imports: [CommonModule, GaleriaRoutingModule, FormsModule],
 })
-export class GaleriaModule { }
+export class GaleriaModule {}

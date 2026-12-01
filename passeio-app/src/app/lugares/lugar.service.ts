@@ -17,22 +17,21 @@ export class LugarService {
     return this.http.get<Lugar[]>('http://localhost:3000/lugares');
   }
 
-  filtrar(nome: string, categoria: string) : Observable<Lugar[]> {
-
+  filtrar(nome: string, categoria: string): Observable<Lugar[]> {
     let parametros = new HttpParams();
 
-    if(nome){
-     parametros = parametros.set('nome_like', nome);
+    console.log('Nome: ', nome);
+
+    if (nome) {
+      parametros = parametros.set('nome_like', nome);
     }
 
-    if(categoria && categoria !== '-1'){
-     parametros = parametros.set('categoria', categoria);
+    if (categoria && categoria !== '-1') {
+      parametros = parametros.set('categoria', categoria);
     }
 
     return this.http.get<Lugar[]>('http://localhost:3000/lugares', {
-      params: parametros
+      params: parametros,
     });
-    
   }
-  
 }

@@ -8,26 +8,37 @@ import { CategoriaService } from '../../categorias/categoria.service';
   selector: 'app-galeria',
   standalone: false,
   templateUrl: './galeria.component.html',
-  styleUrl: './galeria.component.scss'
+  styleUrl: './galeria.component.scss',
 })
 export class GaleriaComponent implements OnInit {
-
   lugares: Lugar[] = [];
   categoriasFiltro: Categoria[] = [];
+  nomeFiltro: string = '';
+  categoriaFiltro: string = '';
 
   constructor(
     private lugarService: LugarService,
-    private categoriaService: CategoriaService
-  ){}
+    private categoriaService: CategoriaService,
+  ) {}
 
   ngOnInit(): void {
-    this.categoriaService.obterTodas().subscribe(cat => this.categoriasFiltro = cat);
+    this.categoriaService
+      .obterTodas()
+      .subscribe((cat) => (this.categoriasFiltro = cat));
 
-    this.lugarService.obterTodas().subscribe(lug => this.lugares = lug);
+    this.lugarService.obterTodas().subscribe((lug) => (this.lugares = lug));
   }
 
-  getTotalEstrelas(lugar: Lugar) : string {
-    return '&#9733;'.repeat(lugar.avaliacao || 0 ) + '&#9734;'.repeat(5 - (lugar.avaliacao || 0))
+  getTotalEstrelas(lugar: Lugar): string {
+    return (
+      '&#9733;'.repeat(lugar.avaliacao || 0) +
+      '&#9734;'.repeat(5 - (lugar.avaliacao || 0))
+    );
   }
-  
+
+  filtrar() {
+    this.lugarService
+      .filtrar(this.nomeFiltro, this.categoriaFiltro)
+      .subscribe((result) => (this.lugares = result));
+  }
 }

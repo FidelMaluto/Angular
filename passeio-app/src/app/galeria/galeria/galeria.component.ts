@@ -25,5 +25,9 @@ export class GaleriaComponent implements OnInit {
 
     this.lugarService.obterTodas().subscribe(lug => this.lugares = lug);
   }
+
+  getTotalEstrelas(lugar: Lugar) : string {
+    return '&#9733;'.repeat(lugar.avaliacao || 0 ) + '&#9734;'.repeat(5 - (lugar.avaliacao || 0))
+  }
   
 }

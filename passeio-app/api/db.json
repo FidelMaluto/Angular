@@ -2,23 +2,33 @@
   "categorias": [
     {
       "id": "1",
-      "nome": "Restaurantes",
+      "nome": "Restaurante",
       "descricao": "Lugares para alimentação"
     },
     {
       "id": "ii0S8R7XYHU",
-      "nome": "Prais",
+      "nome": "Praia",
       "descricao": "Lugares para diverção"
     },
     {
       "id": "4aqarBxOQi8",
-      "nome": "Shoppings",
+      "nome": "Shopping",
       "descricao": "Lugares para diverção, compras e muito mais"
     },
     {
-      "nome": "Deby",
+      "nome": "Bar",
       "descricao": "hjjjfkkgh\n",
       "id": "gb3yNHTJYks"
+    },
+    {
+      "nome": "Hotel",
+      "descricao": "Lugares para conforto e lazer.",
+      "id": "icD22hGbS2g"
+    },
+    {
+      "nome": "Parquinho",
+      "descricao": "Lugar de diversão para as crianças.",
+      "id": "sUJVf1fasiM"
     }
   ],
   "lugares": [

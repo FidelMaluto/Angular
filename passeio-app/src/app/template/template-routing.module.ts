@@ -14,7 +14,7 @@ const routes: Routes = [
             (m) => m.CategoriasModule,
           ),
           pathMatch: 'full',
-          data: { titulo: 'Categorias', subTitulo: 'Cadastre lugares maravilhosos' }
+          data: { titulo: 'Categorias', subTitulo: 'Cadastre nova categoria' }
       },
       {
         path: 'lugares',

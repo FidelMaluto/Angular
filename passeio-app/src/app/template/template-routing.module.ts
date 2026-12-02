@@ -13,18 +13,22 @@ const routes: Routes = [
           import('../categorias/categorias.module').then(
             (m) => m.CategoriasModule,
           ),
+          pathMatch: 'full',
+          data: { titulo: 'Categorias', subTitulo: 'Cadastre lugares maravilhosos' }
       },
       {
         path: 'lugares',
         loadChildren: () =>
           import('../lugares/lugares.module').then((m) => m.LugaresModule),
         pathMatch: 'full',
+        data: { titulo: 'Lugares', subTitulo: 'Cadastre lugares maravilhosos' }
       },
       {
         path: 'galeria',
         loadChildren: () =>
           import('../galeria/galeria.module').then((m) => m.GaleriaModule),
         pathMatch: 'full',
+        data: { titulo: 'Lista dos melhores lugares', subTitulo: 'Conheça lugares para explorar e se divertir' }
       },
     ],
   },

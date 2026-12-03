@@ -55,6 +55,14 @@
       "urlFoto": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/683037779.jpg?k=fa98b1c77245571149186aa21f8101ec5d7a8b7449824c534740d7d79f039e38&o=",
       "avaliacao": "5",
       "id": "PAWkef02GWQ"
+    },
+    {
+      "nome": "Shoprite",
+      "categoria": "Shopping",
+      "localizacao": "Icolo e Bengo",
+      "urlFoto": "https://slta.co.za/retail-architecture-firms/shopping-mall-design-zango-mall-angola/",
+      "avaliacao": "5",
+      "id": "R9nFhQT"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

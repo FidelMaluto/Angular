@@ -1,1 +1,31 @@
-<p>landingpage works!</p>
+<div
+  class="bg-gradient-to-r from-blue-500 to-blue-700 text-white flex flex-col justify-center items-center"
+>
+  <div class="text-center px-6">
+    <h1 class="text-4xl font-bold mb-4">
+      Bem-Vindo à sua lista de lugares favoritos
+    </h1>
+    <p class="text-lg mb-6">
+      Explore, organize e compartilhe os lugares incríveis que vc adora. Tudo em
+      um só lugar.
+    </p>
+    <button
+    *ngIf="isLoggedIn()"
+      (click)="navegar()"
+      class="bg-white text-blue-400 mb-2 font-semibold py-3 px-8 rounded-full hover:bg-gray-100 flex space-x-3 items-center"
+    >
+      Olá {{ profile?.name }}, click e aproveita o site
+    </button>
+    <button
+    *ngIf="!isLoggedIn()"
+      (click)="logarComGoogle()"
+      class="bg-white text-blue-400 mb-2 font-semibold py-3 px-8 rounded-full hover:bg-gray-100 flex space-x-3 items-center"
+    >
+      <img
+        width="40px"
+        src="https://cdn-icons-png.magnific.com/512/281/281764.png?ga=GA1.1.196327176.1796304515"
+      />
+      Logar com o Google
+    </button>
+  </div>
+</div>

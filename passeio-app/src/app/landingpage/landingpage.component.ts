@@ -10,7 +10,7 @@ import { Router } from '@angular/router';
 })
 export class LandingpageComponent {
 
-  profile: Profile | undefined;
+  profile: Profile | undefined //= { email: 'deby@goal.com', name: 'Deby'};
 
   constructor(private router: Router){}
 

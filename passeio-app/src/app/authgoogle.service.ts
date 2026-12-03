@@ -7,7 +7,7 @@ import { Router } from '@angular/router';
   providedIn: 'root',
 })
 export class AuthgoogleService {
-  private ouathService: OAuthService = inject(OAuthService);
+  private oauthService: OAuthService = inject(OAuthService);
   private router: Router = inject(Router);
   profile = signal<any>(null);
 
@@ -16,28 +16,27 @@ export class AuthgoogleService {
   }
 
   initConfiguration() {
-    this.ouathService.configure(auth);
-    this.ouathService.setupAutomaticSilentRefresh();
-    this.ouathService.loadDiscoveryDocumentAndTryLogin().then(() => {
-      if (this.ouathService.hasValidIdToken()) {
-        this.profile.set(this.ouathService.getIdentityClaims());
+    this.oauthService.configure(auth);
+    this.oauthService.setupAutomaticSilentRefresh();
+    this.oauthService.loadDiscoveryDocumentAndTryLogin().then(() => {
+      if (this.oauthService.hasValidIdToken()) {
+        this.profile.set(this.oauthService.getIdentityClaims());
       }
     });
   }
 
   login() {
-    this.ouathService.initImplicitFlow();
+    this.oauthService.initImplicitFlow();
   }
 
   logout() {
-    this.ouathService.revokeTokenAndLogout();
-    this.ouathService.logOut();
+    this.oauthService.revokeTokenAndLogout();
+    this.oauthService.logOut();
     this.profile.set(null);
     this.router.navigate(['']);
   }
 
-  getLoggedProfile(){
+  getLoggedProfile() {
     return this.profile();
   }
-  
 }

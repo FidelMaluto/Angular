@@ -29,6 +29,7 @@ export class LandingpageComponent {
   isLoggedIn() : boolean{
     const dadosGoogle = this.loginService.getLoggedProfile();
     console.log('Dados do Google: ', dadosGoogle);
+    this.profile = dadosGoogle;
     return !!this.profile;
   }
 

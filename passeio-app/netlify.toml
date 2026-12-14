@@ -1,4 +1,5 @@
 [build]
+  base = "angular/passeio-app"
   command = "npm run build"
   publish = "dist/passeio-app/browser"
 
